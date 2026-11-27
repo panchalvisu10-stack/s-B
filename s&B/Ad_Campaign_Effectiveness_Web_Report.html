@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ad Campaign Effectiveness Analyzer</title>
+<link rel="stylesheet" href="Ad_Campaign_Effectiveness_Web_Report.css">
+</head>
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Ad Campaign Analyzer home">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Campaign Analyzer</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNavigation" aria-expanded="false" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="primaryNavigation">
+      <a href="#overview">Overview</a>
+      <a href="#dataset">Dataset</a>
+      <a href="#statistics">Statistics</a>
+      <a href="#charts">Visual Analysis</a>
+      <a href="#findings">Findings</a>
+      <a href="#team">Project Details</a>
+    </div>
+  </div>
+</nav>
+<header id="top">
+<h1>Ad Campaign Effectiveness Analyzer</h1>
+<p>A data-driven study of advertising performance using descriptive statistics, probability, correlation and visual comparison.</p>
+<p class="header-meta">Academic Project</p>
+</header>
+<div class="wrap">
+<div class="note"><strong>Dataset note:</strong> This report uses an illustrative teaching dataset of 10 fictional campaigns. The figures are created for demonstrating statistical methods and are not actual results from a company or advertising platform. Replace them with teacher-provided data if it becomes available.</div>
+<section id="overview"><h2>01 · Project Overview</h2><p class="muted">The purpose of this project is to understand how effectively different advertising campaigns convert audience attention into customer actions. We compare impressions, clicks, conversions and advertising spend.</p>
+<div class="grid" id="kpis"></div></section>
+<section id="dataset"><h2>02 · Campaign Dataset</h2><p class="muted">Each row represents one sample campaign. Use the channel filter to explore the campaigns by advertising channel.</p>
+<label for="channel"><strong>Filter by channel:</strong> </label> <select id="channel"><option value="All">All channels</option></select>
+<div class="table-wrap"><table><thead><tr><th>Campaign</th><th>Channel</th><th>Spend (₹)</th><th>Impressions</th><th>Clicks</th><th>Conversions</th><th>CTR</th><th>CVR</th><th>CPC (₹)</th><th>CPA (₹)</th></tr></thead><tbody id="dataRows"></tbody></table></div>
+<p class="small">CTR = Clicks ÷ Impressions × 100 · CVR = Conversions ÷ Clicks × 100 · CPC = Spend ÷ Clicks · CPA = Spend ÷ Conversions</p></section>
+<section id="statistics"><h2>03 · Statistical Analysis</h2><div class="two">
+<div class="card"><h3>Descriptive statistics — conversions per campaign</h3><div id="stats"></div></div>
+<div class="card"><h3>Key formulas</h3>
+<div class="statline"><span>Mean</span><strong>Σx ÷ n</strong></div><div class="statline"><span>Median</span><strong>Middle ordered value</strong></div><div class="statline"><span>Mode</span><strong>Most frequent value</strong></div><div class="statline"><span>Population variance</span><strong>Σ(x − μ)² ÷ N</strong></div><div class="statline"><span>Standard deviation</span><strong>√Variance</strong></div><div class="statline"><span>Probability of conversion after click</span><strong>Conversions ÷ Clicks</strong></div>
+<p class="small">For this sample, each campaign is treated as one observation when calculating descriptive statistics. Population variance is used for the ten campaigns in this teaching dataset.</p></div></div></section>
+<section id="charts"><h2>04 · Visual Analysis</h2><div class="two">
+<div class="card"><h3>Conversions by campaign</h3><div id="conversionBars"></div></div>
+<div class="card"><h3>Click-through rate (CTR)</h3><div id="ctrBars"></div></div></div>
+<div class="three section-cards"><div class="card"><h3>Overall conversion rate</h3><div class="metric-value" id="overallCVR"></div><p class="small">Share of clicks that resulted in conversions.</p></div><div class="card"><h3>Correlation</h3><div class="metric-value" id="corr"></div><p class="small">Pearson correlation between clicks and conversions.</p></div><div class="card"><h3>Conversion probability</h3><div class="metric-value" id="prob"></div><p class="small">Estimated chance of conversion for a randomly selected click in this dataset.</p></div></div>
+</section>
+<section id="findings"><h2>05 · Findings &amp; Conclusion</h2><div class="card"><div id="findingsText"></div><hr class="divider"><h3>Conclusion</h3><p class="muted">Statistical analysis helps compare campaigns objectively rather than relying on impressions alone. A campaign can attract many clicks but still have a lower conversion rate. Therefore, campaign success should be judged using multiple measures—especially conversion rate and cost per acquisition—along with the campaign's business goal.</p></div></section>
+<section id="team"><h2>06 · Project Details</h2><div class="card"><div class="statline"><span>Subject</span><strong>Probability &amp; Statistics</strong></div><div class="statline"><span>Project</span><strong>Ad Campaign Effectiveness Analyzer</strong></div></div></section>
+</div><footer>Ad Campaign Effectiveness Analyzer · Probability &amp; Statistics</footer>
+<script src="Ad_Campaign_Effectiveness_Web_Report.js" defer></script>
+</body>
+</html>
